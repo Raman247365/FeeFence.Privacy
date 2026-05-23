@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Feefence app privacy policy." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Privacy — Feefence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0a0a;
+      --silver: #c0c0c0;
+      --text: #e8e8e8;
+      --muted: #9a9a9a;
+      --border: rgba(192, 192, 192, 0.14);
+      --glass: rgba(20, 20, 20, 0.8);
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      font-size: 1rem;
+      line-height: 1.75;
+      color: var(--text);
+      background: var(--bg);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .bg-grid {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(192, 192, 192, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(192, 192, 192, 0.025) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse 70% 50% at 50% 0%, black, transparent);
+    }
+
+    .bg-glow {
+      position: fixed;
+      top: -30%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 600px;
+      height: 400px;
+      background: radial-gradient(ellipse, rgba(192, 192, 192, 0.05), transparent 70%);
+      pointer-events: none;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 3rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--silver);
+    }
+
+    .brand {
+      font-size: 1rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+    }
+
+    .brand span { color: var(--muted); font-weight: 300; }
+
+    h1 {
+      font-size: clamp(1.75rem, 5vw, 2.25rem);
+      font-weight: 300;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(180deg, #fff, var(--silver));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .lead strong { color: var(--text); font-weight: 500; }
+
+    section {
+      margin-bottom: 2rem;
+      padding: 1.5rem 1.35rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      background: var(--glass);
+      backdrop-filter: blur(10px);
+    }
+
+    section:hover { border-color: rgba(255, 255, 255, 0.2); }
+
+    h2 {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--silver);
+      margin-bottom: 0.85rem;
+    }
+
+    p { color: var(--muted); margin-bottom: 0.85rem; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      margin: 0 0 0.85rem 1.1rem;
+      color: var(--muted);
+    }
+
+    li { margin-bottom: 0.35rem; }
+
+    strong { color: var(--text); font-weight: 500; }
+
+    a {
+      color: var(--silver);
+      text-decoration: none;
+      border-bottom: 1px solid rgba(192, 192, 192, 0.3);
+    }
+
+    a:hover { color: #fff; border-color: #fff; }
+
+    .note {
+      margin-top: 0.85rem;
+      padding: 0.85rem 1rem;
+      border-radius: 8px;
+      border-left: 2px solid var(--silver);
+      background: rgba(192, 192, 192, 0.05);
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .contact {
+      margin-top: 0.5rem;
+    }
+
+    .contact a { border-bottom: none; font-size: 1.05rem; }
+
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.8rem;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <header>
+      <div class="mark">F</div>
+      <div class="brand">Fee<span>fence</span></div>
+    </header>
+
+    <h1>Privacy</h1>
+    <p class="updated">Last updated May 2026</p>
+
+    <p class="lead">
+      <strong>Feefence</strong> is an Android app that helps you block distracting apps and track usage.
+      If you sign in, some data is stored on your phone and synced with our servers so features work across reinstalls and devices.
+      We don’t sell your data or run ads.
+    </p>
+
+    <section id="collect">
+      <h2>What we collect</h2>
+      <p><strong>Account (if you sign up):</strong> email, username, password (handled by Firebase—we never see your plain password), and language preference.</p>
+      <p><strong>On your phone:</strong> which apps you installed, which apps you blocked, launch counts, screen time (if you grant Usage Access), notes you write in the app, and unlock/payment attempts.</p>
+      <p><strong>Optional social features:</strong> if you add Mutuals, a Guardian, or a Ward, we store connection requests, chat messages, and—only when you agree—data your Guardian is allowed to see (like usage stats).</p>
+      <p><strong>Payments:</strong> Razorpay handles card details. We only get whether a payment succeeded and basic unlock info.</p>
+      <div class="note">
+        Our Accessibility service only sees <strong>which app is open</strong> (package name)—not what you type, read, or see on screen.
+      </div>
+    </section>
+
+    <section id="permissions">
+      <h2>Permissions</h2>
+      <p>The app asks for sensitive Android permissions so blocking works:</p>
+      <ul>
+        <li><strong>Usage access</strong> — screen time and analytics</li>
+        <li><strong>Display over other apps</strong> — block screen</li>
+        <li><strong>Accessibility</strong> — detect when a blocked app opens</li>
+        <li><strong>Internet</strong> — sign-in and sync</li>
+      </ul>
+      <p>Contacts and fingerprint permissions are listed in the manifest but <strong>not used</strong> in the current version.</p>
+    </section>
+
+    <section id="use">
+      <h2>How we use it</h2>
+      <p>To run the app: block apps, show stats, sync your settings, chat, guardian features, and process unlock payments. That’s it.</p>
+    </section>
+
+    <section id="share">
+      <h2>Who sees it</h2>
+      <ul>
+        <li><strong>Google (Firebase)</strong> — hosts accounts and cloud data</li>
+        <li><strong>Razorpay</strong> — if you pay for an unlock</li>
+        <li><strong>Other Feefence users</strong> — only what you choose to share (e.g. a Guardian you connected)</li>
+      </ul>
+      <p>We don’t sell your information to advertisers.</p>
+    </section>
+
+    <section id="keep">
+      <h2>Storage &amp; deletion</h2>
+      <p>Data stays on your phone and in Firebase while you have an account. Sign out keeps cloud data; delete your account in the app (or email us) to remove it. Local data may remain until you uninstall or clear app storage.</p>
+    </section>
+
+    <section id="kids">
+      <h2>Kids</h2>
+      <p>Feefence isn’t aimed at children under 13. Guardian features are for voluntary accountability between people who can consent (e.g. a parent and teen).</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes</h2>
+      <p>We may update this page. The date above will change when we do.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Questions</h2>
+      <p>Feefence · India</p>
+      <p class="contact"><a href="mailto:Raman042024@gmail.com">Raman042024@gmail.com</a></p>
+      <p style="margin-top:0.75rem">Also see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google</a> (Firebase) and <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener">Razorpay</a> privacy policies.</p>
+    </section>
+
+    <footer>© <span id="year"></span> Feefence</footer>
+  </div>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
